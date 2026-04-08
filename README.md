@@ -1,2 +1,12 @@
 # okashaali-Portfolio-Website
-"I'm Okasha Ali, a Developer dedicated to building seamless digital solutions. With a primary focus on Web Development, I bridge the gap between aesthetic design and solid performance. When I'm away from my keyboard, you'll find me exploring tech gear, gaming, or refining my skills in digital photo manipulation."
+Hi there, I'm MD OKASHA ALI 👋
+
+I am an aspiring Computer Science professional currently focused on mastering Data Structures, Algorithms, and Core CS subjects like DBMS and Operating Systems. I love building efficient solutions and exploring the depths of computer systems.
+
+🔭 Currently working on: Enhancing my problem-solving skills and technical portfolio.
+
+🌱 Learning: Advanced SQL, Computer Networking, and System Design.
+
+💬 Ask me about: Java/C++, Data Structures, or even PC optimization!
+
+⚡ Fun fact: I enjoy customizing my digital workspace to keep things organized and efficient.
